@@ -1,0 +1,38 @@
+# --- Données brutes (volumineuses, téléchargées séparément) ---
+data/raw/*
+!data/raw/.gitkeep
+
+# --- Données traitées : parquets ignorés, mais meta.json = livrable d'audit ---
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/meta.json
+
+# --- Modèles : tout ignorer sauf les ONNX compacts (produit livrable) ---
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/mlp_onnx_int8.onnx
+!artifacts/mlp_onnx_fp32.onnx
+!artifacts/rf_compact_onnx.onnx
+
+
+# --- Résultats : preuves d'évaluation à conserver ---
+results/*
+!results/.gitkeep
+!results/metrics_*.json
+!results/benchmark.csv
+!results/feature_importance_rf_full.csv
+!results/figures/*.png
+
+# --- Journal d'audit : exemple versionné pour la traçabilité ---
+logs/*
+!logs/.gitkeep
+!logs/audit.jsonl
+
+
+# --- Cache / env ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env

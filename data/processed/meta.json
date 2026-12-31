@@ -1,0 +1,99 @@
+{
+  "features": [
+    "Header_Length",
+    "Protocol Type",
+    "Time_To_Live",
+    "Rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "ack_count",
+    "syn_count",
+    "fin_count",
+    "rst_count",
+    "HTTP",
+    "HTTPS",
+    "DNS",
+    "Telnet",
+    "SMTP",
+    "SSH",
+    "IRC",
+    "TCP",
+    "UDP",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "IGMP",
+    "IPv",
+    "LLC",
+    "Tot sum",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "Tot size",
+    "IAT",
+    "Number",
+    "Variance"
+  ],
+  "categories": [
+    "Benign",
+    "DDoS",
+    "Mirai",
+    "Recon"
+  ],
+  "seed": 42,
+  "frac": 1.0,
+  "max_per_class": 60000,
+  "split_by_scenario": false,
+  "audit": {
+    "rows_loaded": 581923,
+    "rows_with_nan_or_inf": 13,
+    "rows_label_conflict_removed": 12,
+    "exact_duplicates_removed": 155237,
+    "constant_features": [],
+    "rows_final": 126670,
+    "class_distribution": {
+      "DDoS": 60000,
+      "Mirai": 39566,
+      "Benign": 16560,
+      "Recon": 10544
+    },
+    "split_mode": "stratified_random",
+    "train_distribution": {
+      "DDoS": 42000,
+      "Mirai": 27696,
+      "Benign": 11592,
+      "Recon": 7381
+    },
+    "train_n_files": 1,
+    "val_distribution": {
+      "DDoS": 9000,
+      "Mirai": 5935,
+      "Benign": 2484,
+      "Recon": 1581
+    },
+    "val_n_files": 1,
+    "test_distribution": {
+      "DDoS": 9000,
+      "Mirai": 5935,
+      "Benign": 2484,
+      "Recon": 1582
+    },
+    "test_n_files": 1,
+    "scenario_overlap_train_test": [
+      "Merged01.csv"
+    ],
+    "scenario_overlap_train_val": [
+      "Merged01.csv"
+    ],
+    "scenario_overlap_val_test": [
+      "Merged01.csv"
+    ],
+    "scenario_overlap_note": "Un seul fichier source (Merged01.csv) : les overlaps de sc\u00e9nario sont attendus en mode stratified_random et ne constituent pas une fuite. La s\u00e9paration train/val/test est v\u00e9rifi\u00e9e au niveau des lignes (hash)."
+  }
+}
